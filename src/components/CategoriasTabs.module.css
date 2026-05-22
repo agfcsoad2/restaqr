@@ -1,0 +1,58 @@
+.nav {
+  background: var(--bg);
+  border-bottom: 1px solid var(--border);
+  position: sticky;
+  top: 73px;
+  z-index: 90;
+}
+
+.scroll {
+  display: flex;
+  gap: 4px;
+  padding: 10px 16px;
+  overflow-x: auto;
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+
+.scroll::-webkit-scrollbar {
+  display: none;
+}
+
+.tab {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 8px 16px;
+  border-radius: 24px;
+  border: 1px solid transparent;
+  background: transparent;
+  color: var(--text-2);
+  font-family: var(--font-body);
+  font-size: 0.82rem;
+  font-weight: 400;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: all var(--transition);
+  flex-shrink: 0;
+}
+
+.tab:active {
+  transform: scale(0.96);
+}
+
+.tab.activa {
+  background: var(--gold-dim);
+  border-color: rgba(201, 168, 76, 0.35);
+  color: var(--gold);
+  font-weight: 500;
+}
+
+.emoji {
+  font-size: 15px;
+  line-height: 1;
+}
+
+.nombre {
+  letter-spacing: 0.01em;
+}

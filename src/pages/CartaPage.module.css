@@ -1,0 +1,75 @@
+.page {
+  min-height: 100dvh;
+  background: var(--bg);
+  display: flex;
+  flex-direction: column;
+}
+
+.main {
+  flex: 1;
+  padding: 0 20px;
+  max-width: 640px;
+  margin: 0 auto;
+  width: 100%;
+}
+
+.categoriaHeader {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 20px 0 12px;
+  border-bottom: 1px solid var(--border);
+  margin-bottom: 4px;
+}
+
+.categoriaEmoji {
+  font-size: 22px;
+  line-height: 1;
+}
+
+.categoriaNombre {
+  font-family: var(--font-display);
+  font-size: 1.15rem;
+  font-weight: 700;
+  color: var(--text);
+  flex: 1;
+  letter-spacing: -0.01em;
+}
+
+.categoriaCuenta {
+  font-size: 0.75rem;
+  color: var(--text-3);
+  background: var(--surface);
+  padding: 4px 10px;
+  border-radius: 10px;
+}
+
+.lista {
+  display: flex;
+  flex-direction: column;
+}
+
+.bebidaAviso {
+  margin: 12px 0 4px;
+  padding: 10px 12px;
+  background: rgba(82, 132, 224, 0.08);
+  border: 1px solid rgba(82, 132, 224, 0.2);
+  border-radius: 10px;
+  font-size: 0.75rem;
+  color: #5284e0;
+  line-height: 1.4;
+}
+
+.postresIntro {
+  padding: 16px 20px 10px;
+  border-bottom: 1px solid var(--border);
+  background: var(--bg2);
+}
+
+.postresTag {
+  font-size: 0.72rem;
+  color: var(--gold);
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  margin-bottom: 4px;
+}
